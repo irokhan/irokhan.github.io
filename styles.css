@@ -120,6 +120,7 @@ select {
 
 .platforms {
   display: flex;
+  align-items: center;
   justify-content: center;
   gap: .75rem;
   flex-wrap: wrap;
@@ -138,10 +139,12 @@ select {
 
 .platform img { object-fit: contain; }
 
-.release-status {
-  margin: .5rem 0 0;
-  color: var(--ink-muted);
-  font-size: .84rem;
+.store-badge { border-radius: .45rem; }
+
+.store-badge img {
+  display: block;
+  width: auto;
+  height: 2.75rem;
 }
 
 .gallery {
